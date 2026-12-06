@@ -1,4 +1,4 @@
-# x11-desktop-apps_screenshot
+# x11-screenshot
 
 A lightweight Bash screenshot script for X11 window managers (tested on `i3`).
 
